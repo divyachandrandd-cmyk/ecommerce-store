@@ -1,0 +1,134 @@
+
+/* =================================
+   BLUECART - GLOBAL CSS
+================================= */
+
+:root {
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    color: #263746;
+    background: #F3FAFE;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --primary: #168AAD;
+    --primary-dark: #126782;
+    --sky-blue: #61C4E8;
+    --light-blue: #DFF4FF;
+    --background: #F3FAFE;
+    --white: #FFFFFF;
+    --text: #263746;
+    --muted: #718394;
+    --border: #E0F0F8;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* ROOT */
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* PARAGRAPHS */
+
+p {
+    line-height: 1.6;
+}
+
+/* LINKS */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* BUTTONS */
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* INPUTS */
+
+input, select {
+    font-family: inherit;
+    outline: none;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* SELECTION */
+
+::selection {
+    background: #BDEBFC;
+    color: #126782;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F3FAFE;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8BD3EC;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #168AAD;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+}
