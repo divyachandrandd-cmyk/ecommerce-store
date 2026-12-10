@@ -108,11 +108,7 @@ http://localhost:5173
 ```
 
 
-```
-
-## 🚀 Live Demo
-
-**Live Website:** 
+``` 
 
 ## 📁 GitHub Repository
 
