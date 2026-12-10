@@ -78,7 +78,7 @@ ecommerce-store/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/divyachandrandd-cmyk/ecommerce-store.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -107,31 +107,16 @@ Open the local URL displayed in your terminal, usually:
 http://localhost:5173
 ```
 
-## 📸 Screenshots
 
-### Desktop View
-
-Add your desktop screenshot here.
-
-```text
-![Desktop View](screenshots/desktop.png)
-```
-
-### Mobile View
-
-Add your mobile screenshot here.
-
-```text
-![Mobile View](screenshots/mobile.png)
 ```
 
 ## 🚀 Live Demo
 
-**Live Website:** YOUR_DEPLOYED_WEBSITE_URL
+**Live Website:** 
 
 ## 📁 GitHub Repository
 
-**GitHub Link:** YOUR_GITHUB_REPOSITORY_URL
+**GitHub Link:** https://github.com/divyachandrandd-cmyk/ecommerce-store.git
 
 ## 🤖 AI Usage Declaration
 
